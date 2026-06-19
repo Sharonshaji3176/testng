@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-17T10:50:42 IST" name="Default suite" finished-at="2026-06-17T10:50:49 IST" duration-ms="7044">
+    <groups>
+    </groups>
+    <test started-at="2026-06-17T10:50:42 IST" name="Default test" finished-at="2026-06-17T10:50:49 IST" duration-ms="7044">
+      <class name="Testscript.Javascriptexecutor">
+        <test-method is-config="true" signature="browserinitialization()[pri:0, instance:Testscript.Javascriptexecutor@73a1e9a9]" started-at="2026-06-17T10:50:42 IST" name="browserinitialization" finished-at="2026-06-17T10:50:47 IST" duration-ms="4882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserinitialization -->
+        <test-method signature="javasriptscroll()[pri:0, instance:Testscript.Javascriptexecutor@73a1e9a9]" started-at="2026-06-17T10:50:47 IST" name="javasriptscroll" finished-at="2026-06-17T10:50:49 IST" duration-ms="2107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- javasriptscroll -->
+      </class> <!-- Testscript.Javascriptexecutor -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
